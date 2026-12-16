@@ -142,6 +142,13 @@ img {
   color: var(--bg-white);
 }
 
+.logo-img {
+  height: 44px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
 /* Fixed Top Navigation Bar */
 .navbar {
   position: fixed;
