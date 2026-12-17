@@ -524,6 +524,24 @@ img {
   gap: 0.75rem;
 }
 
+.footer-logo {
+  color: var(--bg-white);
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footer-logo .logo-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
 .footer h4 {
   color: var(--bg-white);
   font-size: 1.05rem;
