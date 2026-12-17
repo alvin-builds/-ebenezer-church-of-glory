@@ -641,7 +641,11 @@ transform: translateY(0);
 grid-template-columns: repeat(2, 1fr);
 }
 .footer-grid {
-grid-template-columns: repeat(2, 1fr);
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 3rem;
+  padding-bottom: 3.5rem;
+  border-bottom: 1px solid #1E293B;
 }
 .split-grid {
 grid-template-columns: 1fr;
