@@ -498,7 +498,7 @@ img {
   height: 100%;
   border: 0;
 }
-
+/* <-- Make sure this closing brace is present! */
 /* Multi-Column Footer */
 .footer {
   background-color: #0F172A;
