@@ -46,48 +46,51 @@
   <section class="section" id="plan-visit">
     <div class="container">
       <div class="card-grid-2">
-        <!-- Left Column: Validated Contact Form -->
-        <div class="form-card fade-in">
-          <span class="section-tag">Send a Message</span>
-          <h2 class="section-title" style="font-size: 1.85rem;">Contact &amp; Prayer Requests</h2>
-          <p class="card-text">Fill out the form below and a member of our pastoral or hospitality team will get back to you promptly.</p>
+       <!-- Left Column: Validated Contact Form -->
+<div class="form-card fade-in">
+  <span class="section-tag">Send a Message</span>
+  <h2 class="section-title" style="font-size: 1.85rem;">Contact &amp; Prayer Requests</h2>
+  <p class="card-text">Fill out the form below and a member of our pastoral or hospitality team will get back to you promptly.</p>
 
-          <form id="contactForm" novalidate>
-            <div class="form-group">
-              <label for="fullName" class="form-label">Full Name *</label>
-              <input type="text" id="fullName" class="form-control" placeholder="e.g. Sarah Mwangi" required />
-              <span class="error-msg"></span>
-            </div>
+  <form action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="b9a919fa-f9eb-40fb-8124-d7a4f2532896" />
+    <input type="hidden" name="subject" value="New Message - Ebenezer Church Website" />
+    <input type="checkbox" name="botcheck" style="display: none;" />
 
-            <div class="form-group">
-              <label for="email" class="form-label">Email Address *</label>
-              <input type="email" id="email" class="form-control" placeholder="e.g. sarah@example.com" required />
-              <span class="error-msg"></span>
-            </div>
+    <div class="form-group">
+      <label for="fullName" class="form-label">Full Name *</label>
+      <input type="text" id="fullName" name="name" class="form-control" placeholder="e.g. Sarah Mwangi" required />
+    </div>
 
-            <div class="form-group">
-              <label for="subject" class="form-label">How Can We Help? *</label>
-              <select id="subject" class="form-control" required>
-                <option value="">Select a topic...</option>
-                <option value="visit">Plan a Sunday Visit</option>
-                <option value="prayer">Submit a Prayer Request</option>
-                <option value="ministry">Join a Ministry Team</option>
-                <option value="general">General Inquiry</option>
-              </select>
-              <span class="error-msg"></span>
-            </div>
+    <div class="form-group">
+      <label for="email" class="form-label">Email Address *</label>
+      <input type="email" id="email" name="email" class="form-control" placeholder="e.g. sarah@example.com" required />
+    </div>
 
-            <div class="form-group">
-              <label for="message" class="form-label">Your Message *</label>
-              <textarea id="message" rows="5" class="form-control" placeholder="Write your message or prayer request here..." required></textarea>
-              <span class="error-msg"></span>
-            </div>
+    <div class="form-group">
+      <label for="phone" class="form-label">Phone / WhatsApp Number *</label>
+      <input type="tel" id="phone" name="phone" class="form-control" placeholder="e.g. 0712 345 678" required />
+    </div>
 
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-            <div id="contactFeedback" class="form-feedback"></div>
-          </form>
-        </div>
+    <div class="form-group">
+      <label for="subject" class="form-label">How Can We Help? *</label>
+      <select id="subject" name="topic" class="form-control" required>
+        <option value="">Select a topic...</option>
+        <option value="Plan a Sunday Visit">Plan a Sunday Visit</option>
+        <option value="Submit a Prayer Request">Submit a Prayer Request</option>
+        <option value="Join a Ministry Team">Join a Ministry Team</option>
+        <option value="General Inquiry">General Inquiry</option>
+      </select>
+    </div>
 
+    <div class="form-group">
+      <label for="message" class="form-label">Your Message *</label>
+      <textarea id="message" name="message" rows="5" class="form-control" placeholder="Write your message or prayer request here..." required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+  </form>
+</div>
         <!-- Right Column: Address & Google Maps Embed -->
         <div class="fade-in">
           <div class="card" style="margin-bottom: 1.5rem;">
