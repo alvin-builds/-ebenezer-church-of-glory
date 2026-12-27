@@ -278,7 +278,7 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
   text-align: center;
   color: var(--text-dark);
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(245, 247, 251, 0.94)),
-              url('images-logo.png') center/cover no-repeat;
+              url('stone-png.png') center/cover no-repeat;
   padding: 8rem 1rem 4rem;
 }
 
