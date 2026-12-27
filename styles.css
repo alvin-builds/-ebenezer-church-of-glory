@@ -486,8 +486,11 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
 
 .map-wrapper iframe { width: 100%; height: 100%; border: 0; display: block; }
 
+/* ============ FOOTER — now with images-logo.png background ============ */
 .footer {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(238, 242, 249, 0.98));
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(238, 242, 249, 0.96)),
+    url('stone-png.png') center/cover no-repeat;
   color: var(--text-muted);
   padding: 5rem 0 2rem;
   border-top: 1px solid var(--glass-border);
@@ -502,6 +505,8 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
   gap: 3rem;
   padding-bottom: 3.5rem;
   border-bottom: 1px solid var(--border-color);
+  position: relative;
+  z-index: 2;
 }
 
 .footer-logo {
@@ -594,6 +599,8 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
   padding-top: 2rem;
   font-size: 0.85rem;
   color: var(--text-muted);
+  position: relative;
+  z-index: 2;
 }
 
 .back-to-top {
