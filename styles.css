@@ -850,19 +850,38 @@ img {
   }
   html { scroll-behavior: auto; }
 }
-/* ============ HERO IMAGE (replaces h1 text) ============ */
+/* ============ HERO LOGO IMAGE (replaces the h1 text) ============ */
 .hero-logo {
   display: flex;
   justify-content: center;
   align-items: center;
   margin-bottom: 1.5rem;
+  line-height: 0;
 }
 
 .hero-logo-img {
   max-width: 100%;
+  width: auto;
   height: auto;
+  max-height: 260px;
   object-fit: contain;
-  border-radius: 16px;
-  filter: drop-shadow(0 0 30px rgba(139, 92, 246, 0.45));
+  border-radius: 20px;
+  filter: drop-shadow(0 0 40px rgba(139, 92, 246, 0.55))
+          drop-shadow(0 0 20px rgba(244, 114, 182, 0.35));
 }
 
+/* Tablet */
+@media (max-width: 768px) {
+  .hero-logo-img {
+    max-height: 200px;
+    border-radius: 16px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .hero-logo-img {
+    max-height: 160px;
+    border-radius: 12px;
+  }
+}
