@@ -850,3 +850,19 @@ img {
   }
   html { scroll-behavior: auto; }
 }
+/* ============ HERO IMAGE (replaces h1 text) ============ */
+.hero-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.hero-logo-img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+  filter: drop-shadow(0 0 30px rgba(139, 92, 246, 0.45));
+}
+
