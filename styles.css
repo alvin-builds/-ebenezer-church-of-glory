@@ -290,7 +290,7 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
   pointer-events: none;
 }
 
-.hero-subpage { min-height: 55vh; padding-top: 10rem; }
+.hero-subpage { min-height: 85vh; padding-top: 10rem; }
 
 .hero-content { max-width: 800px; position: relative; z-index: 3; }
 
