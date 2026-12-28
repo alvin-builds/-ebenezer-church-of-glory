@@ -277,7 +277,7 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
   justify-content: center;
   text-align: center;
   color: var(--text-dark);
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.70), rgba(245, 247, 251, 0.84)),
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.60), rgba(245, 247, 251, 0.74)),
               url('stone-png.png') center/cover no-repeat;
   padding: 8rem 1rem 4rem;
 }
@@ -489,7 +489,7 @@ img { max-width: 100%; height: auto; display: block; object-fit: contain; }
 /* ============ FOOTER — now with images-logo.png background ============ */
 .footer {
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.70), rgba(238, 242, 249, 0.84)),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.60), rgba(238, 242, 249, 0.74)),
     url('stone-png.png') center/cover no-repeat;
   color: var(--text-muted);
   padding: 5rem 0 2rem;
